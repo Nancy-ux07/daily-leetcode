@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0014-longest-common-prefix) |
 | [0088-merge-sorted-array](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nancy-ux07/daily-leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -38,6 +39,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0242-valid-anagram) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
