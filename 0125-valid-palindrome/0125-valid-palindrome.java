@@ -5,21 +5,20 @@ class Solution {
         while(i<j){
             if(!Character.isLetterOrDigit(s.charAt(i))){
                 i++;
-                continue;
             }
-            if(!Character.isLetterOrDigit(s.charAt(j))){
+            else if(!Character.isLetterOrDigit(s.charAt(j))){
                 j--;
-                continue;
             }
+            else{
+                char left=Character.toLowerCase(s.charAt(i));
+                char right=Character.toLowerCase(s.charAt(j));
+                if(left != right){
+                    return false;
+                }
 
-            if (Character.toLowerCase(s.charAt(i)) !=
-                Character.toLowerCase(s.charAt(j))) {
-                return false;
+                i++;
+                j--;
             }
-
-            
-            i++;
-            j--;
         }
         return true;
     }
