@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0088-merge-sorted-array) |
+| [0242-valid-anagram](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0242-valid-anagram) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Nancy-ux07/daily-leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Greedy
 |  |
@@ -29,4 +30,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Hash Table
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0242-valid-anagram) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Nancy-ux07/daily-leetcode/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
